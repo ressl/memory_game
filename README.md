@@ -1,4 +1,8 @@
 # Memory Game
+<!-- ressl-badges -->
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
+![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 A simple memory game.
 
