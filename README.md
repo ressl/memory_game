@@ -40,3 +40,11 @@ This project is licensed under the GNU Affero General Public License v3.0 Licens
 
 * udacity.com
 * anna clementson
+
+---
+
+<!-- ressl-footer -->
+**Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
+
+If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+
